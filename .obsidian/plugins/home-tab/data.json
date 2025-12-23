@@ -1,0 +1,54 @@
+{
+  "logoType": "none",
+  "logo": {
+    "lucideIcon": "",
+    "imagePath": "",
+    "imageLink": ""
+  },
+  "logoScale": 1.2,
+  "iconColorType": "default",
+  "wordmark": "",
+  "customFont": "interfaceFont",
+  "fontSize": "4em",
+  "fontColorType": "default",
+  "fontWeight": 600,
+  "maxResults": 5,
+  "showbookmarkedFiles": true,
+  "showRecentFiles": false,
+  "maxRecentFiles": 5,
+  "storeRecentFile": true,
+  "showPath": true,
+  "selectionHighlight": "default",
+  "showShortcuts": true,
+  "markdownOnly": false,
+  "unresolvedLinks": false,
+  "recentFilesStore": [
+    {
+      "filepath": "Projets/Reading Lists/Reading List - Blockchain & Crypto Fundamental.md",
+      "timestamp": 1766470786317
+    },
+    {
+      "filepath": "_Home.md",
+      "timestamp": 1766469959389
+    },
+    {
+      "filepath": "Off/Templates/Daily Template.md",
+      "timestamp": 1766469956039
+    },
+    {
+      "filepath": "Atlas/Sources/Cinémathèque/It's a Wonderful Life.md",
+      "timestamp": 1766469419267
+    },
+    {
+      "filepath": "Gaming DB.base",
+      "timestamp": 1766468848548
+    }
+  ],
+  "bookmarkedFileStore": [],
+  "searchDelay": 0,
+  "replaceNewTabs": true,
+  "newTabOnStart": false,
+  "closePreviousSessionTabs": false,
+  "omnisearch": true,
+  "showOmnisearchExcerpt": true
+}

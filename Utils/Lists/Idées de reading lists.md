@@ -1,0 +1,94 @@
+---
+created: 2024-11-16
+tag: lecture 
+---
+
+**See Also**: 
+- [[Reading List - Fandom Extraction]]
+- [[Lecture]]
+
+- Histoire des USA
+- La guerre de Secession
+- L'alt-right
+- Histoire de France
+- Histoire de l'Allemagne
+- Histoire de l'Italie
+- Anarchisme
+- Guerre civile espagnole
+- Histoire du Japon
+- Histoire de la Chine
+- Guerre de Crimée
+- Histoire de l'Empire romain
+- Chute des civilisations
+- Les systèmes politiques
+- Histoire de la démocratie
+- Stoïcisme
+- Les différentes philosophie
+- Islam, vue d'ensemble
+- Les mouvements chrétiens
+- Hindouisme vue d'ensemble
+- Quackers
+- Shinto
+- Boudhisme
+- Histoire du monde avant l'Homme
+- La perse
+- Sumer et la Mésopotamie
+- Zoroastrisme
+- Byzance
+- L'extrème droite en FR
+- Les courants économiques
+- Comprendre l'économie
+- La sociologie
+- Histoire du capitalisme
+- Littérature
+	- américaine
+	- anglaise
+	- victorienne
+- Confusianisme
+- Philosophie des Lumières
+- Mouvement hippie
+- Le keynisianisme
+- Histoire de l'argent
+- Les bases de la physique
+- Les bases de la chimie
+- L'école de Chicago
+- L'informatique bas niveau
+- Python
+- Oponopono
+- Les triades chinoises
+- Le mysticisme juif
+- panorama de l'histoire de la peinture
+- la finance et les marchés
+- les bases de l'architecture
+- design
+- spéculation et conséquences
+- les bases de la psycho
+- la vente
+- le marketing
+- les grandes découvertes
+- le techno-solutionisme
+- l'anarchisme vert
+- le capitalisme vert
+- le changement climatique
+- l'aquarelle
+- la pnl
+- musique et maths
+- la photographie
+- les mouvements réactionnaires
+- la gestion de portefeuille
+- le trading
+- l'investissement
+- l'illustration
+- le dessin
+- le piano
+- la mao
+- s'occuper des plantes
+- la biologie
+- la blockchain
+- la construction de bateaux
+- histoire de l'aviation
+- les samouraï
+- monter une entreprise
+## Références
+
+

@@ -1,0 +1,48 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.inFolder("Atlas/Sources/Ludothèque")
+    order:
+      - file.name
+      - genre
+      - status
+      - hltb
+      - played
+    sort:
+      - property: progress
+        direction: ASC
+      - property: formula.Untitled 2
+        direction: ASC
+      - property: formula.Untitled
+        direction: ASC
+      - property: prog_bar
+        direction: DESC
+      - property: formulas
+        direction: DESC
+      - property: hltb
+        direction: DESC
+    columnSize:
+      file.name: 360
+      note.genre: 343
+      note.status: 136
+  - type: table
+    name: En cours
+    filters:
+      and:
+        - file.inFolder("Atlas/Sources/Ludothèque")
+        - status == "en cours"
+    order:
+      - file.name
+      - genre
+      - status
+      - hltb
+      - played
+    sort:
+      - property: hltb
+        direction: DESC
+    columnSize:
+      file.name: 360
+      note.genre: 343
+      note.status: 136

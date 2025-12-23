@@ -1,0 +1,26 @@
+{
+  "calendarSources": [
+    {
+      "type": "local",
+      "color": "#8fb4f0",
+      "directory": "Calendar/Calendar Notes"
+    },
+    {
+      "type": "ical",
+      "color": "#c7c7c7",
+      "url": "https://calendar.google.com/calendar/ical/jq03s20trfd8rjac0nip4hdo00%40group.calendar.google.com/public/basic.ics"
+    },
+    {
+      "type": "ical",
+      "color": "#28d272",
+      "url": "https://calendar.google.com/calendar/ical/matthieuledeuf%40gmail.com/public/basic.ics"
+    }
+  ],
+  "defaultCalendar": 0,
+  "firstDay": 1,
+  "initialView": {
+    "desktop": "timeGridWeek",
+    "mobile": "timeGrid3Days"
+  },
+  "timeFormat24h": true
+}

@@ -1,0 +1,13 @@
+{
+  "cssTheme": "Primary",
+  "theme": "moonstone",
+  "enabledCssSnippets": [
+    "Cornell",
+    "CustomStyles",
+    "Obsidian-Cards-Snippet",
+    "Obsidian-Wide-Views-Snippet",
+    "multi-columns"
+  ],
+  "baseFontSize": 17,
+  "showRibbon": true
+}
